@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "com.vela.gamebox",
+    "restype": "quick_app",
+    "name": "游戏盒子",
+    "description": "等车、排队、通勤的零碎两分钟，不用掏手机，抬腕就能掷一次骰、叫一次分、走一步象。\n飞行棋、斗地主、斗兽棋三款离线 AI 陪玩，无联网、无广告，适配小米手环 9 Pro 与 10 Pro。\n把棋牌桌塞进 212×520 的跑道屏：橙色飞机起飞、地主亮底牌、鼠吃象过河进穴。三款游戏、独立 AI、抬手即玩。",
+    "preview": [
+      "media/Screenshot_2026_1213_125954.png",
+      "media/IMG_20261227_110502.webp",
+      "media/Shell++_10.png",
+      "media/Shell++_framed_10pro_black_10.png",
+      "media/Shell++_framed_10pro_gray_10.png"
+    ],
+    "icon": "media/IMG_20261227_110445.webp",
+    "cover": "media/IMG_20261227_110502.webp",
+    "author": [
+      {
+        "name": "z_name",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.gamebox.release.1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.vela.gamebox.release.1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
